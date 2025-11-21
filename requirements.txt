@@ -1,0 +1,35 @@
+# LangSmith Learning Curriculum - Dependencies
+
+# Core LangChain packages
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-community==0.0.20
+
+# LangSmith
+langsmith==0.0.75
+
+# Environment management
+python-dotenv==1.0.0
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.3
+
+# Statistical analysis (for A/B testing)
+scipy==1.11.4
+
+# Visualization (optional, for advanced exercises)
+matplotlib==3.8.2
+
+# HTTP requests (for custom alerts)
+requests==2.31.0
+
+# Vector stores (for RAG exercises)
+faiss-cpu==1.7.4
+
+# Additional utilities
+pydantic==2.5.3
+
+# Testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
